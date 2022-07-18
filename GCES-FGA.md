@@ -15,7 +15,7 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
     <summary>
         <h1 id="2022-1">2022-1</h1>
     </summary>
-    <details open>
+    <details>
         <summary>
             <h2 id="sprint-0-23-06-2022-05-07-2022-">Sprint 0 (23/06/2022 - 05/07/2022)</h2>
         </summary>
@@ -67,6 +67,62 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
                 <tr>
                     <td>10/07/2022</td>
                     <td>Criação da documentação da sprint 0</td>
+                    <td><a href="https://github.com/Joao-Moura">Joao-Moura</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </details>
+    <details open>
+        <summary>
+            <h2 id="sprint-1-05-07-2022-19-07-2022-">Sprint 1 (05/07/2022 - 19/07/2022)</h2>
+        </summary>
+        <h3 id="objetivos">Objetivos</h3>
+        <p>Ao contrário da sprint inicial (onboarding), essa busca que os integrantes do grupo iniciem o desenvolvimento de pelo menos uma issue, com ou sem abertura de um pull request. Também é marcada pelo desenvolvimento da pipeline, que sofreu um atraso em decorrência de dependências com outras issues, correção de problemas na inicialização do ambiente, documentações e tentativas de solucionar problemas encontrados no Jandig.</p>
+        <h3 id="pareamentos">Pareamentos</h3>
+        <p>Como pareamentos, pode se destacar os seguintes grupos:</p>
+        <ul>
+            <li>João Pedro Moura e Eliseu</li>
+        </ul>
+        <h3 id="distribui-o-das-tarefas">Distribuição das Tarefas</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Tarefa</th>
+                    <th>Integrante(s)</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><a href="https://github.com/memeLab/Jandig/issues/457">Configure development pipeline #457</a></td>
+                    <td><a href="https://github.com/Joao-Moura">Joao-Moura</a> e <a href="https://github.com/eliseukadesh67">eliseukadesh67</a></td>
+                    <td><a href="https://github.com/memeLab/Jandig/pull/460">Em desenvolvimento</a></td>
+                </tr>
+                <tr>
+                    <td><a href="https://github.com/memeLab/Jandig/issues/459">Problems setting up the environment #459</a></td>
+                    <td><a href="https://github.com/eliseukadesh67">eliseukadesh67</a></td>
+                    <td><a href="https://github.com/memeLab/Jandig/pull/461">Revisão</a></td>
+                </tr>
+                <tr>
+                    <td><a href="https://github.com/memeLab/Jandig/issues/434">Dependabot can't update vulnerable dependencies without a lockfile #434</a></td>
+                    <td><a href="https://github.com/Joao-Moura">Joao-Moura</a></td>
+                    <td><a href="https://github.com/memeLab/Jandig/pull/463">Revisão</a></td>
+                </tr>
+            </tbody>
+        </table>
+        <h3 id="versionamento">Versionamento</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Data</th>
+                    <th>Alteração</th>
+                    <th>Autor</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>10/07/2022</td>
+                    <td>Criação da documentação da sprint 1</td>
                     <td><a href="https://github.com/Joao-Moura">Joao-Moura</a></td>
                 </tr>
             </tbody>
