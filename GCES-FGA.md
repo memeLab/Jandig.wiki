@@ -83,6 +83,7 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
         <ul>
             <li>João Pedro Moura e Eliseu</li>
             <li>João Victor Valadão e Marcelo</li>
+            <li>Júlia, Yuri e Lucas</li>
         </ul>
         <h3 id="distribui-o-das-tarefas">Distribuição das Tarefas</h3>
         <table>
@@ -142,9 +143,14 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
             </thead>
             <tbody>
                 <tr>
-                    <td>10/07/2022</td>
+                    <td>18/07/2022</td>
                     <td>Criação da documentação da sprint 1</td>
                     <td><a href="https://github.com/Joao-Moura">Joao-Moura</a></td>
+                </tr>
+                <tr>
+                    <td>18/07/2022</td>
+                    <td>Alteração da distribuição de tarefas</td>
+                    <td><a href="https://github.com/joaovaladao">joaovaladao</a></td>
                 </tr>
             </tbody>
         </table>
