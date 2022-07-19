@@ -108,6 +108,11 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
                     <td><a href="https://github.com/Joao-Moura">Joao-Moura</a></td>
                     <td><a href="https://github.com/memeLab/Jandig/pull/463">Revisão</a></td>
                 </tr>
+                <tr>
+                    <td><a href="https://github.com/memeLab/Jandig/issues/464">Creating a marker results in badgateway #464</a></td>
+                    <td><a href="https://github.com/mibasFerraz">mibasFerraz</a>, <a href="https://github.com/yuriAlves5">YuriAlves5</a> e <a href="https://github.com/julisous">julisous</a></td>
+                    <td><a href="https://github.com/memeLab/Jandig/pull/464">Em desenvolvimento</a></td>
+                </tr>
             </tbody>
         </table>
         <h3 id="versionamento">Versionamento</h3>
