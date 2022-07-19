@@ -82,6 +82,7 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
         <p>Como pareamentos, pode se destacar os seguintes grupos:</p>
         <ul>
             <li>João Pedro Moura e Eliseu</li>
+            <li>João Victor Valadão e Marcelo</li>
         </ul>
         <h3 id="distribui-o-das-tarefas">Distribuição das Tarefas</h3>
         <table>
@@ -122,6 +123,11 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
                     <td><a href="https://github.com/memeLab/Jandig/issues/465">Navigation error on "Help" page #465</a></td>
                     <td><a href="https://github.com/mibasFerraz">mibasFerraz</a>, <a href="https://github.com/yuriAlves5">YuriAlves5</a> e <a href="https://github.com/julisous">julisous</a></td>
                     <td><a href="https://github.com/memeLab/Jandig/pull/465">Em desenvolvimento</a></td>
+                </tr>
+                <tr>
+                    <td><a href="https://github.com/memeLab/Jandig/issues/462">Create a help installation document #462</a></td>
+                    <td><a href="https://github.com/joaovaladao">joaovaladao</a> e <a href="https://github.com/santosm46">santosm46</a></td>
+                    <td><a href="https://github.com/memeLab/Jandig/pull/467">Revisão</a></td>
                 </tr>
             </tbody>
         </table>
