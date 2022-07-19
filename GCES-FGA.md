@@ -111,7 +111,7 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
                 <tr>
                     <td><a href="https://github.com/memeLab/Jandig/issues/466">Create a object results in a TypeError #466</a></td>
                     <td><a href="https://github.com/mibasFerraz">mibasFerraz</a>, <a href="https://github.com/yuriAlves5">YuriAlves5</a> e <a href="https://github.com/julisous">julisous</a></td>
-                    <td><a href="https://github.com/memeLab/Jandig/pull/464">Em desenvolvimento</a></td>
+                    <td><a href="https://github.com/memeLab/Jandig/pull/466">Em desenvolvimento</a></td>
                 </tr>
 <tr>
                     <td><a href="https://github.com/memeLab/Jandig/issues/464">Creating a marker results in badgateway #464</a></td>
