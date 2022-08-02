@@ -72,7 +72,7 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
             </tbody>
         </table>
     </details>
-    <details open>
+    <details>
         <summary>
             <h2 id="sprint-1-05-07-2022-19-07-2022-">Sprint 1 (05/07/2022 - 19/07/2022)</h2>
         </summary>
@@ -151,6 +151,67 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
                     <td>18/07/2022</td>
                     <td>Alteração da distribuição de tarefas</td>
                     <td><a href="https://github.com/joaovaladao">joaovaladao</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </details>
+    <details open>
+        <summary>
+            <h2 id="sprint-2-19-07-2022-02-08-2022-">Sprint 2 (19/07/2022 - 02/08/2022)</h2>
+        </summary>
+        <h3 id="objetivos">Objetivos</h3>
+        <p>Sprint voltada para o prosseguimento do desenvolvimento das issues, além do planejamento e ínicio de outras. Como ponto notável, tem-se a aprovação de dois pull requests (um terceiro se encontra em revisão), bem como continuidade do desenvolvimento da pipeline.</p>
+        <h3 id="pareamentos">Pareamentos</h3>
+        <p>Como pareamentos, pode se destacar os seguintes grupos:</p>
+        <ul>
+            <li>João Pedro Moura e Eliseu</li>
+        </ul>
+        <h3 id="distribui-o-das-tarefas">Distribuição das Tarefas</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Tarefa</th>
+                    <th>Integrante(s)</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><a href="https://github.com/memeLab/Jandig/issues/457">Configure development pipeline #457</a></td>
+                    <td><a href="https://github.com/Joao-Moura">Joao-Moura</a> e <a href="https://github.com/eliseukadesh67">eliseukadesh67</a></td>
+                    <td><a href="https://github.com/memeLab/Jandig/pull/460">Em desenvolvimento</a></td>
+                </tr>
+                <tr>
+                    <td><a href="https://github.com/memeLab/Jandig/issues/459">Problems setting up the environment #459</a></td>
+                    <td><a href="https://github.com/eliseukadesh67">eliseukadesh67</a></td>
+                    <td><a href="https://github.com/memeLab/Jandig/pull/461">Concluída</a></td>
+                </tr>
+                <tr>
+                    <td><a href="https://github.com/memeLab/Jandig/issues/434">Dependabot can't update vulnerable dependencies without a lockfile #434</a></td>
+                    <td><a href="https://github.com/Joao-Moura">Joao-Moura</a></td>
+                    <td><a href="https://github.com/memeLab/Jandig/pull/463">Concluída</a></td>
+                </tr>
+                <tr>
+                    <td><a href="https://github.com/memeLab/Jandig/issues/462">Create a help installation document #462</a></td>
+                    <td><a href="https://github.com/joaovaladao">joaovaladao</a> e <a href="https://github.com/santosm46">santosm46</a></td>
+                    <td><a href="https://github.com/memeLab/Jandig/pull/467">Revisão</a></td>
+                </tr>
+            </tbody>
+        </table>
+        <h3 id="versionamento">Versionamento</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Data</th>
+                    <th>Alteração</th>
+                    <th>Autor</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>02/08/2022</td>
+                    <td>Criação da documentação da sprint 2</td>
+                    <td><a href="https://github.com/Joao-Moura">Joao-Moura</a></td>
                 </tr>
             </tbody>
         </table>
