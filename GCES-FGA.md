@@ -219,9 +219,9 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
                     <td>Criação da documentação da sprint 2</td>
                     <td><a href="https://github.com/Joao-Moura">Joao-Moura</a></td>
                 </tr>
-     Alteração da distribuição de tarefas           <tr>
+                <tr>
                     <td>02/08/2022</td>
-                    <td></td>
+                    <td>Alteração da distribuição de tarefas</td>
                     <td><a href="https://github.com/joaovaladao">joaovaladao</a></td>
                 </tr>
             </tbody>
