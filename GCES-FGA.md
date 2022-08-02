@@ -203,7 +203,7 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
                     <td><a href="https://github.com/memeLab/Jandig/pull/461">Concluída</a></td>
                 </tr>
                 <tr>
-                    <td>Closing and review old issues and Pull request <a href="https://github.com/memeLab/Jandig/issues/249">#249</a> <a href="https://github.com/memeLab/Jandig/issues/118">#118</a> <a href="https://github.com/memeLab/Jandig/issues/450">#450</a> <a href="https://github.com/memeLab/Jandig/issues/90">#90</a> <a href="https://github.com/memeLab/Jandig/issues/206">#206</a> </td>
+                    <td>Closing and review old issues<a href="https://github.com/memeLab/Jandig/issues/249">#249</a> <a href="https://github.com/memeLab/Jandig/issues/118">#118</a> <a href="https://github.com/memeLab/Jandig/issues/450">#450</a> <a href="https://github.com/memeLab/Jandig/issues/90">#90</a> <a href="https://github.com/memeLab/Jandig/issues/206">#206</a> and Pull request <a href="https://github.com/memeLab/Jandig/pull/467">#467</a></td>
                     <td><a href="https://github.com/mibasFerraz">mibasFerraz</a> e <a href="https://github.com/yuriAlves5">YuriAlves5</a>
                     <td>Concluída</td>
                 </tr>
