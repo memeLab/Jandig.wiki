@@ -234,6 +234,11 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
                     <td>Alteração da distribuição de tarefas</td>
                     <td><a href="https://github.com/joaovaladao">joaovaladao</a></td>
                 </tr>
+                <tr>
+                    <td>02/08/2022</td>
+                    <td>Adição das tarefas</td>
+                    <td><a href="https://github.com/yuriAlves5">YuriAlves</a></td>
+                </tr>
             </tbody>
         </table>
     </details>
