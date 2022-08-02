@@ -165,6 +165,7 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
         <p>Como pareamentos, pode se destacar os seguintes grupos:</p>
         <ul>
             <li>João Pedro Moura e Eliseu</li>
+            <li>João Victor Valadão e Marcelo</li>
         </ul>
         <h3 id="distribui-o-das-tarefas">Distribuição das Tarefas</h3>
         <table>
@@ -196,6 +197,11 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
                     <td><a href="https://github.com/joaovaladao">joaovaladao</a> e <a href="https://github.com/santosm46">santosm46</a></td>
                     <td><a href="https://github.com/memeLab/Jandig/pull/467">Revisão</a></td>
                 </tr>
+                <tr>
+                    <td>Review open Pull Requests</td>
+                    <td><a href="https://github.com/joaovaladao">joaovaladao</a></td>
+                    <td><a href="https://github.com/memeLab/Jandig/pull/461">Concluída</a></td>
+                </tr>
             </tbody>
         </table>
         <h3 id="versionamento">Versionamento</h3>
@@ -212,6 +218,11 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
                     <td>02/08/2022</td>
                     <td>Criação da documentação da sprint 2</td>
                     <td><a href="https://github.com/Joao-Moura">Joao-Moura</a></td>
+                </tr>
+     Alteração da distribuição de tarefas           <tr>
+                    <td>02/08/2022</td>
+                    <td></td>
+                    <td><a href="https://github.com/joaovaladao">joaovaladao</a></td>
                 </tr>
             </tbody>
         </table>
