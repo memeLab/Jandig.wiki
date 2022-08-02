@@ -207,6 +207,11 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
                     <td><a href="https://github.com/mibasFerraz">mibasFerraz</a> e <a href="https://github.com/yuriAlves5">YuriAlves5</a>
                     <td>Concluída</td>
                 </tr>
+                <tr>
+                    <td><a href="https://github.com/memeLab/Jandig/issues/231">Adjust vertical spaces #231</a></td>
+                    <td><a href="https://github.com/mibasFerraz">mibasFerraz</a> e <a href="https://github.com/yuriAlves5">YuriAlves5</a>
+                    <td>Em desenvolvimento</td>
+                </tr>
             </tbody>
         </table>
         <h3 id="versionamento">Versionamento</h3>
