@@ -202,6 +202,11 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
                     <td><a href="https://github.com/joaovaladao">joaovaladao</a></td>
                     <td><a href="https://github.com/memeLab/Jandig/pull/461">Concluída</a></td>
                 </tr>
+                <tr>
+                    <td>Revisando issues antigas</td>
+                    <td><a href="https://github.com/mibasFerraz">mibasFerraz</a> e <a href="https://github.com/yuriAlves5">YuriAlves5</a>
+                    <td><a href="https://github.com/memeLab/Jandig/pull/461">Concluída</a></td>
+                </tr>
             </tbody>
         </table>
         <h3 id="versionamento">Versionamento</h3>
