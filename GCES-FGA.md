@@ -155,7 +155,7 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
             </tbody>
         </table>
     </details>
-    <details open>
+    <details>
         <summary>
             <h2 id="sprint-2-19-07-2022-02-08-2022-">Sprint 2 (19/07/2022 - 02/08/2022)</h2>
         </summary>
@@ -238,6 +238,63 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
                     <td>02/08/2022</td>
                     <td>Adição das tarefas</td>
                     <td><a href="https://github.com/yuriAlves5">YuriAlves</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </details>
+    <details open>
+        <summary>
+            <h2 id="sprint-3-02-08-2022-16-08-2022">Sprint 3 (02/08/2022 - 16/08/2022)</h2>
+        </summary>
+        <h3 id="objetivos">Objetivos</h3>
+        <p>Sprint voltada totalmente para a continuação do desenvolvimento das issues que haviam sido iniciadas, além do ínicio de novas tasks.</p>
+        <h3 id="pareamentos">Pareamentos</h3>
+        <p>Como pareamentos, pode se destacar os seguintes grupos:</p>
+        <ul>
+            <li>João Pedro Moura e Eliseu</li>
+            <li>João Pedro Moura e Júlia</li>
+        </ul>
+        <h3 id="distribui-o-das-tarefas">Distribuição das Tarefas</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Tarefa</th>
+                    <th>Integrante(s)</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><a href="https://github.com/memeLab/Jandig/issues/457">Configure development pipeline #457</a></td>
+                    <td><a href="https://github.com/Joao-Moura">Joao-Moura</a> e <a href="https://github.com/eliseukadesh67">eliseukadesh67</a></td>
+                    <td><a href="https://github.com/memeLab/Jandig/pull/460">Em desenvolvimento</a></td>
+                </tr>
+                <tr>
+                    <td><a href="https://github.com/memeLab/Jandig/issues/462">Create a help installation document #462</a></td>
+                    <td><a href="https://github.com/joaovaladao">joaovaladao</a> e <a href="https://github.com/santosm46">santosm46</a></td>
+                    <td><a href="https://github.com/memeLab/Jandig/pull/467">Re-revisão</a></td>
+                </tr>
+                <tr>
+                    <td><a href="https://github.com/memeLab/Jandig/issues/231">Adjust vertical spaces #231</a></td>
+                    <td><a href="https://github.com/mibasFerraz">mibasFerraz</a> e <a href="https://github.com/yuriAlves5">YuriAlves5</a>
+                    <td>Em desenvolvimento</td>
+                </tr>
+            </tbody>
+        </table>
+        <h3 id="versionamento">Versionamento</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Data</th>
+                    <th>Alteração</th>
+                    <th>Autor</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>16/08/2022</td>
+                    <td>Criação da documentação da sprint 2</td>
+                    <td><a href="https://github.com/Joao-Moura">Joao-Moura</a></td>
                 </tr>
             </tbody>
         </table>
