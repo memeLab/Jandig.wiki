@@ -293,7 +293,7 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
             <tbody>
                 <tr>
                     <td>16/08/2022</td>
-                    <td>Criação da documentação da sprint 2</td>
+                    <td>Criação da documentação da sprint 3</td>
                     <td><a href="https://github.com/Joao-Moura">Joao-Moura</a></td>
                 </tr>
             </tbody>
