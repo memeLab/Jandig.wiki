@@ -272,7 +272,7 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
                 <tr>
                     <td><a href="https://github.com/memeLab/Jandig/issues/457">Configure development pipeline #457</a></td>
                     <td><a href="https://github.com/Joao-Moura">Joao-Moura</a> e <a href="https://github.com/eliseukadesh67">eliseukadesh67</a></td>
-                    <td><a href="https://github.com/memeLab/Jandig/pull/460">Em desenvolvimento</a></td>
+                    <td><a href="https://github.com/memeLab/Jandig/pull/460">Revisão</a></td>
                 </tr>
                 <tr>
                     <td><a href="https://github.com/memeLab/Jandig/issues/462">Create a help installation document #462</a></td>
@@ -325,6 +325,11 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
                     <td>16/08/2022</td>
                     <td>Alteração nas tarefas</td>
                     <td><a href="https://github.com/mibasFerraz">mibasFerraz</a></td>
+                </tr>
+                <tr>
+                    <td>18/08/2022</td>
+                    <td>Alteração no status da tarefa</td>
+                    <td><a href="https://github.com/eliseukadesh67">eliseukadesh67</a></td>
                 </tr>
             </tbody>
         </table>
