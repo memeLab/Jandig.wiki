@@ -277,7 +277,7 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
                 <tr>
                     <td><a href="https://github.com/memeLab/Jandig/issues/231">Adjust vertical spaces #231</a></td>
                     <td><a href="https://github.com/mibasFerraz">mibasFerraz</a> e <a href="https://github.com/yuriAlves5">YuriAlves5</a>
-                    <td>Em desenvolvimento</td>
+                    <td><a href="https://github.com/memeLab/Jandig/pull/475">Concluída</a></td>
                 </tr>
                 <tr>
                     <td>Review open Pull Requests</td>
@@ -305,6 +305,11 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
                     <td>02/08/2022</td>
                     <td>Alteração da distribuição de tarefas</td>
                     <td><a href="https://github.com/joaovaladao">joaovaladao</a></td>
+                </tr>
+                <tr>
+                    <td>16/08/2022</td>
+                    <td>Alteração nas tarefas</td>
+                    <td><a href="https://github.com/mibasFerraz">mibasFerraz</a></td>
                 </tr>
             </tbody>
         </table>
