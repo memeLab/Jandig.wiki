@@ -279,6 +279,11 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
                     <td><a href="https://github.com/mibasFerraz">mibasFerraz</a> e <a href="https://github.com/yuriAlves5">YuriAlves5</a>
                     <td>Em desenvolvimento</td>
                 </tr>
+                <tr>
+                    <td>Review open Pull Requests</td>
+                    <td><a href="https://github.com/joaovaladao">joaovaladao</a></td>
+                    <td><a href="https://github.com/memeLab/Jandig/pull/474">Concluída</a></td>
+                </tr>
             </tbody>
         </table>
         <h3 id="versionamento">Versionamento</h3>
@@ -295,6 +300,11 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
                     <td>16/08/2022</td>
                     <td>Criação da documentação da sprint 3</td>
                     <td><a href="https://github.com/Joao-Moura">Joao-Moura</a></td>
+                </tr>
+                <tr>
+                    <td>02/08/2022</td>
+                    <td>Alteração da distribuição de tarefas</td>
+                    <td><a href="https://github.com/joaovaladao">joaovaladao</a></td>
                 </tr>
             </tbody>
         </table>
