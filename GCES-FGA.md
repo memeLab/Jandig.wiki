@@ -294,6 +294,11 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
                     <td><a href="https://github.com/joaovaladao">joaovaladao</a></td>
                     <td><a href="https://github.com/memeLab/Jandig/pull/474">Concluída</a></td>
                 </tr>
+                <tr>
+                    <td>Redo translation</td>
+                    <td><a href="https://github.com/julisous">julisous</a></td>
+                    <td><a href="https://github.com/memeLab/Jandig/pull/476">Concluída</a></td>
+                </tr>
             </tbody>
         </table>
         <h3 id="versionamento">Versionamento</h3>
