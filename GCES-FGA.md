@@ -128,7 +128,12 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
                 <tr>
                     <td><a href="https://github.com/memeLab/Jandig/issues/462">Create a help installation document #462</a></td>
                     <td><a href="https://github.com/joaovaladao">joaovaladao</a> e <a href="https://github.com/santosm46">santosm46</a></td>
-                    <td><a href="https://github.com/memeLab/Jandig/pull/467">Revisão</a></td>
+                    <td><a href=<"https://github.com/memeLab/Jandig/pull/467">Revisão</a></td>
+                </tr>
+                <tr>
+                    <td><a href="https://github.com/memeLab/Jandig/issues/476">Redo translation #476</a></td>
+                    <td><a href="https://github.com/julisous">joaovaladao</a></td>
+                    <td><a href=<"https://github.com/memeLab/Jandig/pull/476">Concluído</a></td>
                 </tr>
             </tbody>
         </table>
