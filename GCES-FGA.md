@@ -41,6 +41,34 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
                 <td>1</td>
                 <td>2</td>
             </tr>
+            <tr>
+                <td>Lucas Lima Ferraz</td>
+                <td>4</td>
+                <td>2</td>
+                <td>1</td>
+                <td>2</td>
+            </tr>
+            <tr>
+                <td>João Victor Valadão</td>
+                <td>5</td>
+                <td>0</td>
+                <td>0</td>
+                <td>1</td>
+            </tr>
+            <tr>
+                <td>Júlia Farias Sousa </td>
+                <td>8</td>
+                <td>0</td>
+                <td>0</td>
+                <td>1</td>
+            </tr>
+            <tr>
+                <td>Yuri Alves Bacarias</td>
+                <td>2</td>
+                <td>4</td>
+                <td>0</td>
+                <td>1</td>
+            </tr>
         </tbody>
     </table>
     <details>
