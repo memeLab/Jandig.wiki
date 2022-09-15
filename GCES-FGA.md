@@ -34,6 +34,13 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
                 <td>1</td>
                 <td>3</td>
             </tr>
+            <tr>
+                <td>Eliseu Kadesh Rosa Assunção Júnior</td>
+                <td>10</td>
+                <td>4</td>
+                <td>1</td>
+                <td>2</td>
+            </tr>
         </tbody>
     </table>
     <details>
