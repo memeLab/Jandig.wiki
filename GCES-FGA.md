@@ -71,6 +71,9 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
             </tr>
         </tbody>
     </table>
+    <p>
+        <a href="https://youtu.be/RyJ2L6BR9ls">Apresentação</a>
+    </p>
     <details>
         <summary>
             <h2 id="sprint-0-23-06-2022-05-07-2022-">Sprint 0 (23/06/2022 - 05/07/2022)</h2>
