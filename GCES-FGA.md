@@ -44,7 +44,7 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
             <tr>
                 <td>Lucas Lima Ferraz</td>
                 <td>4</td>
-                <td>2</td>
+                <td>4</td>
                 <td>1</td>
                 <td>2</td>
             </tr>
