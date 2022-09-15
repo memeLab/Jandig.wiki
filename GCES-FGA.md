@@ -15,6 +15,27 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
     <summary>
         <h1 id="2022-1">2022-1</h1>
     </summary>
+    <h3 id="resumos">Resumo das Contribuições</h3>
+    <table>
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Commits Individuais</th>
+                <th>Commits em Dupla</th>
+                <th>Número de PRs aceitos</th>
+                <th>Número de PRs abertos</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>João Pedro Moura Oliveira</td>
+                <td>22</td>
+                <td>4</td>
+                <td>1</td>
+                <td>3</td>
+            </tr>
+        </tbody>
+    </table>
     <details>
         <summary>
             <h2 id="sprint-0-23-06-2022-05-07-2022-">Sprint 0 (23/06/2022 - 05/07/2022)</h2>
@@ -247,7 +268,7 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
             </tbody>
         </table>
     </details>
-    <details open>
+    <details>
         <summary>
             <h2 id="sprint-3-02-08-2022-16-08-2022">Sprint 3 (02/08/2022 - 16/08/2022)</h2>
         </summary>
@@ -269,6 +290,11 @@ Para os próximos semestres que forem utilizar essa Wiki, seguir o seguinte padr
                 </tr>
             </thead>
             <tbody>
+                <tr>
+                    <td><a href="https://github.com/memeLab/Jandig/issues/468"> Create an Django REST API viewset that supports List and Retrieve for Markers #468</a></td>
+                    <td><a href="https://github.com/Joao-Moura">Joao-Moura</a> e <a href="https://github.com/julisous">julisous</a></td>
+                    <td><a href="https://github.com/memeLab/Jandig/pull/472">Em desenvolvimento</a></td>
+                </tr>
                 <tr>
                     <td><a href="https://github.com/memeLab/Jandig/issues/457">Configure development pipeline #457</a></td>
                     <td><a href="https://github.com/Joao-Moura">Joao-Moura</a> e <a href="https://github.com/eliseukadesh67">eliseukadesh67</a></td>
